@@ -1,0 +1,44 @@
+[
+  {
+    "title": "High-Throughput Stock & Ledger Queues for Multi-Branch ERPNext",
+    "excerpt": "Applying order-matching and event-sourcing ideas to prevent lock contention during peak POS, M-Pesa, and inventory postings.",
+    "url": "https://medium.com/@M-kip/high-throughput-ledgers-erpnext",
+    "date": "2026-02-03",
+    "displayDate": "FEB 2026"
+  },
+  {
+    "title": "Rate-Limited OTP & Verification Flows for Patient Portals and Kiosks",
+    "excerpt": "Designing resilient one-time code generation, SMS/email delivery, and replay protection for clinic check-ins and APIs.",
+    "url": "https://medium.com/@M-kip/rate-limited-otp-patient-portals",
+    "date": "2026-01-11",
+    "displayDate": "JAN 2026"
+  },
+  {
+    "title": "Separating DocTypes, Controllers, and Vue 3 Portals in Frappe v16",
+    "excerpt": "A practical look at MVC-style boundaries in Frappe and ERPNext—keeping business rules, API endpoints, and Marley Healthcare UIs clean as apps scale.",
+    "url": "https://medium.com/@M-kip/mvc-boundaries-frappe-v16-vue-portals",
+    "date": "2024-04-25",
+    "displayDate": "APR 2024"
+  },
+  {
+    "title": "Inventory Consistency Across ERPNext Stock, Web Portals, and POS",
+    "excerpt": "Lessons from catalog modeling, reservation locks, and checkout reconciliation when syncing storefronts with Frappe Stock Ledger Entries.",
+    "url": "https://medium.com/@M-kip/inventory-consistency-erpnext-portals",
+    "date": "2026-02-24",
+    "displayDate": "FEB 2026"
+  },
+  {
+    "title": "Field Dispatch, Routing, and Territory Tracking for Mining & Service Teams",
+    "excerpt": "Architecture notes on geospatial indexing, offline-tolerant check-ins, and route updates for distributed East African operations.",
+    "url": "https://medium.com/@M-kip/field-dispatch-routing-erpnext",
+    "date": "2026-03-10",
+    "displayDate": "MAR 2026"
+  },
+  {
+    "title": "Designing Audit-Safe Payment Orchestration for M-Pesa, Cards & Invoices",
+    "excerpt": "End-to-end transaction state machines, webhook idempotency, and ERPNext Payment Entry reconciliation without double-posting.",
+    "url": "https://medium.com/@M-kip/payment-orchestration-mpesa-erpnext",
+    "date": "2026-03-24",
+    "displayDate": "MAR 2026"
+  }
+]

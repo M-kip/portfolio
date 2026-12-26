@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Sharing State Across ERPNext Kiosks & DocTypes Without Memory Bloat",
+    "excerpt": "Applying flyweight-style caching and shared metadata patterns so multi-tenant Frappe workers and patient kiosks stay fast under load.",
+    "url": "https://medium.com/@M-kip/shared-state-frappe-kiosks-doctypes",
+    "date": "2024-04-26",
+    "displayDate": "APR 2024"
+  },
+  {
+    "title": "Separating DocTypes, Controllers, and Vue 3 Portals in Frappe v16",
+    "excerpt": "A practical look at MVC-style boundaries in Frappe and ERPNext—keeping business rules, API endpoints, and Marley Healthcare UIs clean as apps scale.",
+    "url": "https://medium.com/@M-kip/mvc-boundaries-frappe-v16-vue-portals",
+    "date": "2024-04-25",
+    "displayDate": "APR 2024"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Clinic Patient Self-Service Portal",
+    "description": "Custom Vue 3 and TypeScript self-service patient portal integrated with Frappe/ERPNext v16 and Marley Healthcare, replacing manual front-desk intake with patient registration and real-time appointment slot booking.",
+    "tech": "Frappe v16, ERPNext, Marley Healthcare, Vue 3, TypeScript, frappe-ui, Pinia, Tailwind CSS",
+    "language": "Vue",
+    "links": {
+      "github": "https://github.com/M-kip/frappe_webportals"
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "name": "Multi-Tenant SaaS Platform for ERPNext",
+    "description": "Frappe app for single-site multi-tenant foundations, forked and customized for provisioning isolated tenant workspaces on self-hosted Frappe/ERPNext infrastructure.",
+    "tech": "Frappe Framework, Python, Multi-Tenancy, Docker, Traefik",
+    "language": "Python",
+    "links": {
+      "github": "https://github.com/M-kip/saas_platform"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "name": "Automated SMS Notification Gateway",
+    "description": "Python-based SMS gateway utility for bridging mobile SMS messaging with backend automation and notification workflows.",
+    "tech": "Python, REST APIs, Messaging Automation",
+    "language": "Python",
+    "links": {
+      "github": "https://github.com/M-kip/android-sms-gateway"
+    },
+    "featured": true,
+    "order": 3
+  },
+  {
+    "name": "AI Language Tutor (HSK 1–3)",
+    "description": "Virtual assistant with RAG capabilities grounded in HSK 1–3 textbooks to generate practice questions, explanations, and contextual examples for Mandarin learners.",
+    "tech": "Python, RAG, LLMs, Vector Search",
+    "language": "Python",
+    "links": {
+      "github": "https://github.com/M-kip/ChineseVirtualTeacher"
+    },
+    "featured": true,
+    "order": 4
+  },
+  {
+    "name": "Enterprise Operations Web Portal (Hakika Soko)",
+    "description": "Enterprise web application supporting business operations, workflow digitization, and legacy database integration at Hakika Soko.",
+    "tech": "JavaScript, Django REST, Oracle SQL/PL/SQL",
+    "language": "JavaScript",
+    "links": {
+      "github": "https://github.com/M-kip/hakika_web_app"
+    },
+    "featured": true,
+    "order": 5
+  },
+  {
+    "name": "Secure 3-Party Delivery Escrow App",
+    "description": "Trustless 3-party escrow for secure physical goods delivery on Midnight Network — seller, buyer, and logistics provider transact using ZK proofs of pickup and delivery.",
+    "tech": "JavaScript, Zero-Knowledge Proofs, Midnight Network",
+    "language": "JavaScript",
+    "links": {
+      "github": "https://github.com/M-kip/Midnight-Pangolin"
+    },
+    "featured": true,
+    "order": 6
+  }
+]

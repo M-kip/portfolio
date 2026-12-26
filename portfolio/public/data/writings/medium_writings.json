@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Why ERPNext Accounting Should Never Use Float for Tax & M-Pesa Ledgers",
+    "url": "https://medium.com/@M-kip/erpnext-accounting-float-precision-ledgers",
+    "date": "2026-11-18",
+    "displayDate": "NOV 2026",
+    "excerpt": "Rounding drift in multi-currency invoices, VAT/eTIMS splits, and why decimal discipline matters in ERP systems."
+  },
+  {
+    "title": "Designing a Self-Service Patient Portal & Kiosk on Frappe v16 and Marley Healthcare",
+    "url": "https://medium.com/@M-kip/frappe-v16-marley-healthcare-patient-portal",
+    "date": "2026-10-09",
+    "displayDate": "OCT 2026",
+    "excerpt": "Lessons from replacing manual front-desk queues with Vue 3, frappe-ui, and real-time slot booking."
+  },
+  {
+    "title": "Multi-Tenant ERPNext on Docker & Traefik: Lessons from Self-Hosting",
+    "url": "https://medium.com/@M-kip/multi-tenant-erpnext-docker-traefik",
+    "date": "2026-09-22",
+    "displayDate": "SEP 2026",
+    "excerpt": "Isolating clinic and SME sites on AlmaLinux VPS with automated TLS, Redis, and MariaDB without PaaS lock-in."
+  },
+  {
+    "title": "Bridging Legacy Oracle SQL/PL/SQL Databases with Modern REST APIs",
+    "url": "https://medium.com/@M-kip/legacy-oracle-sql-rest-apis",
+    "date": "2026-07-14",
+    "displayDate": "JUL 2026",
+    "excerpt": "Patterns for migrating enterprise workflows off fragmented spreadsheets without breaking production reporting."
+  },
+  {
+    "title": "Grounding RAG Pipelines in Domain Textbooks Instead of Generic Prompts",
+    "url": "https://medium.com/@M-kip/domain-grounded-rag-pipelines",
+    "date": "2026-05-29",
+    "displayDate": "MAY 2026",
+    "excerpt": "Structuring retrieval and evaluation for high-accuracy assistants—from HSK study tools to enterprise knowledge bases."
+  },
+  {
+    "title": "Structuring Custom Frappe Apps for Maintainable ERPNext Upgrades",
+    "url": "https://medium.com/@M-kip/custom-frappe-apps-upgrade-safe",
+    "date": "2026-04-12",
+    "displayDate": "APR 2026",
+    "excerpt": "DocTypes, hooks, and API boundaries that keep client customizations clean across Frappe v16 releases."
+  },
+  {
+    "title": "Idempotent Payment Webhooks for Mobile Money & Clinic Billing",
+    "url": "https://medium.com/@M-kip/idempotent-payment-webhooks-erpnext",
+    "date": "2026-02-27",
+    "displayDate": "FEB 2026",
+    "excerpt": "Handling retries, reconciliation edge cases, and audit trails in East African checkout flows."
+  },
+  {
+    "title": "From Django REST to Frappe Controllers: A Backend Engineer’s Notes",
+    "url": "https://medium.com/@M-kip/django-rest-to-frappe-controllers",
+    "date": "2025-11-04",
+    "displayDate": "NOV 2025",
+    "excerpt": "Comparing permissions, background jobs, and serialization when moving between Python web stacks."
+  }
+]
