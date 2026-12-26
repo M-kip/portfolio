@@ -30,7 +30,7 @@
     var projectsGrid = document.getElementById('projects-grid');
     if (!projectsGrid) return;
 
-    fetch('data/projects.json')
+    fetch('/assets/portfolio/data/projects.json')
       .then(function(response) {
         if (!response.ok) throw new Error('Failed to load projects');
         return response.json();
@@ -79,11 +79,11 @@
     if (!writingList) return;
 
     var sources = [
-      'data/writings/medium_writings.json',
-      'data/writings/scaler_writings.json',
-      'data/writings/sweetcodey_writings.json'
+      '/assets/portfolio/data/writings/medium_writings.json',
+      '/assets/portfolio/data/writings/scaler_writings.json',
+      '/assets/portfolio/data/writings/sweetcodey_writings.json'
       // Add more sources here as you create them, e.g.:
-      // 'data/writings/scaler_writings.json'
+      // '/assets/portfolio/data/writings/scaler_writings.json'
     ];
 
     Promise.all(sources.map(function(src) {
