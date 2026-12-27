@@ -73,6 +73,54 @@
       });
   }
 
+// Load and render demos section
+  function loadDemos() {
+    var demosGrid = document.getElementById('demos-grid');
+    if (!demosGrid) return;
+
+    fetch('/assets/portfolio/data/demos.json')
+      .then(function(response) {
+        if (!response.ok) throw new Error('Failed to load demos');
+        return response.json();
+      })
+      .then(function(demos) {
+        // Filter featured demos and sort by order
+        var featuredDemos = demos
+          .filter(function(demo) { return demo.featured; })
+          .sort(function(a, b) { return a.order - b.order; });
+
+        demosGrid.innerHTML = featuredDemos.map(function(demo) {
+          var links = '';
+          if (demo.links.github) {
+            links += `<a href="${demo.links.github}" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" class="project-link" data-tooltip="GitHub">${githubIcon}</a>`;
+          }
+          if (demo.links.live) {
+            links += `<a href="${demo.links.live}" target="_blank" rel="noopener noreferrer" aria-label="View live site" class="project-link" data-tooltip="Live Demo">${externalIcon}</a>`;
+          }
+
+          return `
+            <article class="project-card">
+              <div class="project-card__header">
+                <h3 class="project-card__name">${demo.name}</h3>
+                <div class="project-card__links">
+                  ${links}
+                </div>
+              </div>
+              <p class="project-card__description">${demo.description}</p>
+              <div class="project-card__footer">
+                ${demo.tech ? `<span class="project-card__tech">${demo.tech}</span>` : ''}
+                ${demo.language ? `<span class="project-card__language">${demo.language}</span>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('');
+      })
+      .catch(function(error) {
+        console.error('Error loading demos:', error);
+        demosGrid.innerHTML = '<p style="color: var(--color-text-muted); text-align: center;">Unable to load demos at this time.</p>';
+      });
+  }
+
   // Load and render writing section — merges all files in data/writings/
   function loadWritings() {
     var writingList = document.getElementById('writing-list');
