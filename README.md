@@ -1,101 +1,75 @@
 # Portfolio
 
-A [Frappe](https://frappeframework.com) app that serves as my personal portfolio — hosting my CV and project showcase as static pages.
+A Frappe app for Moses Kiprono Bett's professional portfolio and online CV. It brings together experience, projects, demos, and writing in a responsive website served by Frappe.
 
-Built by designing pages in [Frappe Builder](https://frappe.io/builder) and exporting them into this app, so the site runs on a plain Frappe/bench install with no Builder instance needed.
+The CV presents a Frappe/ERPNext developer and consultant with experience building healthcare workflows and patient portals, integrating local services, working with legacy databases and APIs, and deploying self-hosted applications.
 
 ## Pages
 
-| Route | Description |
-|-------|-------------|
-| `/cv` | My online CV — profile, engagements, core competencies, professional experience, education and contact details |
+| Route | Page |
+| --- | --- |
+| `/portfolio` | Portfolio homepage with profile, experience, projects, and writing |
+| `/portfolio/demos.html` | Project demos |
+| `/cv` | CV with profile, education, core competencies, professional experience, and toolkit |
 
-The CV page includes:
-
-- **Profile** — Moses Kiprono Bett, Bachelor in Computer Science (Moi University, Eldoret; University of Dar es Salaam)
-- **Core competencies** — Python, MariaDB, Redis, PostgreSQL, containerization, orchestration, hosting, DevOps, ERP migrations
-- **Professional experience** — including work with Marley Healthcare (Dar es Salaam, Tanzania)
-- **Toolkit, Contact and Engagement** sections
+The CV covers work with Frappe and ERPNext, Marley Healthcare, Vue 3 and TypeScript portals, M-Pesa and KRA integrations, Python and Django REST APIs, Oracle databases, and Docker/Traefik deployments.
 
 ## Project structure
 
-```
+```text
 portfolio/
-├── export_builder.py              # Exports Frappe Builder pages into this app
-├── portfolio/
-│   ├── hooks.py                   # App hooks
-│   ├── www/
-│   │   └── cv/
-│   │       └── index.html         # CV page, served at /cv
-│   ├── public/
-│   │   └── builder_assets/         # Exported images, styles and scripts
-│   │       ├── page_styles/
-│   │       ├── page_scripts/
-│   │       └── *.jpg / *.webp      # Favicon and page images
-│   └── templates/
+├── hooks.py
+├── public/
+│   ├── builder_assets/       # Styles, scripts, and images used by the CV
+│   ├── css/styles.css        # Portfolio site styles
+│   ├── data/                 # Project and writing data loaded by the site
+│   ├── images/               # Portfolio images and organization logos
+│   ├── js/main.js            # Portfolio interactions and data loading
+│   └── scripts/              # Optional project and writing data sync scripts
+└── www/
+    ├── cv/index.html         # CV page, served at /cv
+    └── portfolio/
+        ├── index.html        # Portfolio homepage
+        └── demos.html        # Demos page
 ```
 
-Pages are plain HTML with a small built-in event helper (`window.events` with `dispatch`/`listen` callbacks) — no external JavaScript libraries are required.
-
-## How pages are exported
-
-`export_builder.py` converts published Builder pages into static HTML:
-
-1. Fetches each route (e.g. `/cv`) from the running site.
-2. Copies referenced images, styles and scripts from `sites/<site>/public/files` into `portfolio/public/builder_assets/` and rewrites asset paths to `/assets/portfolio/builder_assets/`.
-3. Strips Builder analytics/preview scripts (so the page never calls missing Builder APIs).
-4. Writes the result under `portfolio/www/`.
-
-Before running it, edit the constants at the top of the script to match your setup:
-
-```python
-SITE_URL = "http://localhost:8000"   # Your bench URL
-SITE_NAME = "site1.localhost"        # Your site folder name
-APP_NAME = "portfolio"               # This app
-ROUTES = ["/cv"]                     # Published Builder routes to export
-```
-
-Then run it from the bench root:
-
-```bash
-cd $PATH_TO_YOUR_BENCH
-python apps/portfolio/export_builder.py
-```
+The portfolio homepage and demos page load project and writing content from JSON files in `portfolio/public/data/`. The CV is a standalone HTML page with its own styles and theme-toggle assets.
 
 ## Installation
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+Install the app on an existing Frappe bench:
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app portfolio
+cd /path/to/frappe-bench
+bench get-app https://github.com/M-kip/portfolio.git
+bench --site your-site install-app portfolio
 ```
 
-Once installed, the CV is available at `http://<your-site>/cv`.
+The pages will be available at `http://your-site/portfolio`, `http://your-site/portfolio/demos.html`, and `http://your-site/cv`.
 
-## Contributing
+## Updating portfolio data
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+Project and writing data is stored in `portfolio/public/data/`. The optional sync scripts write their output relative to the current working directory, so run them from `portfolio/public`:
+
+```bash
+cd apps/portfolio/portfolio/public
+python scripts/sync_medium.py
+```
+
+`sync_projects.py` refreshes `data/projects.json` and requires a `GITHUB_TOKEN` environment variable. Before running either script, check its configured GitHub account or feed URL to ensure it points to the intended source.
+
+## Development
+
+This app is installed and served through Frappe/bench. The project declares Python 3.14 or newer in `pyproject.toml`; Frappe itself is managed by bench.
+
+To install the repository's pre-commit hooks:
 
 ```bash
 cd apps/portfolio
 pre-commit install
 ```
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-## CI
-
-This app can use GitHub Actions for CI. The following workflows are configured:
-
-- CI: Installs this app and runs unit tests on every push to `develop` branch.
-- Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
+The hooks run Ruff, Prettier, ESLint, and standard file checks. CI also installs the app on a test site and runs the Frappe test suite. Pull requests are checked with pre-commit, Frappe Semgrep rules, and `pip-audit`.
 
 ## License
 
