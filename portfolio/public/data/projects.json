@@ -49,7 +49,8 @@
     "tech": "JavaScript, Django REST, Oracle SQL/PL/SQL",
     "language": "JavaScript",
     "links": {
-      "github": "https://github.com/M-kip/hakika_web_app"
+      "github": "https://github.com/M-kip/hakika_web_app",
+      "live": "https://erp.fractalspacelabs.co.ke"
     },
     "featured": true,
     "order": 5

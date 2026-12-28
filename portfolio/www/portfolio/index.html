@@ -13,22 +13,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Moses Kiprono Bett - Frappe Developer & ERPNext Consultant | CV | Portfolio</title>
-  <meta name="description" content="Frappe Developer & ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
-  <meta name="keywords" content="Moses Kiprono, Frappe developer, ERPNext consultant, Frappe , ERPNext , Fractal Space Labs, Nairobi, Kenya, Marley Healthcare, frappe_webportals, Vue 3, TypeScript, frappe-ui, Python, Django, Docker, Traefik, MariaDB, Redis, Oracle APEX, RAG, Flair Smile Dental Care, Hakika Soko">
-  <meta name="author" content="Moses Kiprono">
+  <title>Moses Kiprono Bett - Frappe Developer &amp; ERPNext Consultant | CV | Portfolio</title>
+  <meta name="description" content="Frappe Developer &amp; ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, Kenyan statutory integrations, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
+  <meta name="keywords" content="Moses Kiprono, Frappe developer, ERPNext consultant, Frappe, ERPNext, Fractal Space Labs, Nairobi, Kenya, Marley Healthcare, frappe_webportals, Vue 3, TypeScript, frappe-ui, Python, Django, Docker, Traefik, MariaDB, Redis, KRA eTIMS, M-Pesa, Oracle APEX, RAG, Flair Smile Dental Care, Hakika Soko">
+  <meta name="author" content="Moses Kiprono Bett">
   <meta name="robots" content="index, follow">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://fractalspacelabs.co.ke/">
-  <meta property="og:title" content="Moses Kiprono Bett - Frappe Developer & ERPNext Consultant | CV">
-  <meta property="og:description" content="Frappe Developer & ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
+  <meta property="og:title" content="Moses Kiprono Bett - Frappe Developer &amp; ERPNext Consultant | CV">
+  <meta property="og:description" content="Frappe Developer &amp; ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, Kenyan statutory integrations, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
   <meta property="og:image" content="https://fractalspacelabs.co.ke/images/avatar.webp">
 
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://fractalspacelabs.co.ke/">
-  <meta property="twitter:title" content="Moses Kiprono Bett - Frappe Developer & ERPNext Consultant | CV">
-  <meta property="twitter:description" content="Frappe Developer & ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
+  <meta property="twitter:title" content="Moses Kiprono Bett - Frappe Developer &amp; ERPNext Consultant | CV">
+  <meta property="twitter:description" content="Frappe Developer &amp; ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, Kenyan statutory integrations, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.">
   <meta property="twitter:image" content="https://fractalspacelabs.co.ke/images/avatar.webp">
 
   <!-- Canonical & Custom MK Favicon -->
@@ -38,7 +38,7 @@
   <link rel="preload" href="/assets/portfolio/images/Avatar.webp" as="image" type="image/webp">
   <link rel="preload" href="/assets/portfolio/images/AvatarDark.webp" as="image" type="image/webp">
 
-  <link rel="stylesheet" href="/assets/portfolio/css/styles.css">
+  <link rel="stylesheet" href="/assets/portfolio/css/styles.css?v={{ frappe.utils.now() | urlencode }}">
   <script>
     (function () { var t = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t) })();
   </script>
@@ -55,14 +55,14 @@
     "jobTitle": "Frappe Developer & ERPNext Consultant",
     "url": "https://fractalspacelabs.co.ke/",
     "image": "https://fractalspacelabs.co.ke/images/avatar.webp",
-    "description": "Frappe Developer & ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.",
+    "description": "Frappe Developer & ERPNext Consultant based in Nairobi, Kenya. Building custom Frappe v16/ERPNext apps, Vue 3 web portals, Marley Healthcare workflows, Kenyan statutory integrations, and self-hosted Docker/Traefik deployments. Founder of Fractal Space Labs.",
     "worksFor": [
       { "@type": "Organization", "name": "Fractal Space Labs" },
       { "@type": "Organization", "name": "Hakika Soko" }
     ],
     "sameAs": [
       "https://github.com/M-kip",
-      "https://linkedin.com/in/your-linkedin-handle"
+      "https://linkedin.com/in/moses-kiprono"
     ]
   }
   </script>
@@ -110,16 +110,29 @@
 
   <main id="main">
     <section id="home" class="hero" aria-labelledby="hero-heading">
+      <!-- Responsive Live Demos Banner above hero content -->
+      <div class="demo-banner" role="region" aria-label="Interactive demos">
+        <div class="demo-banner__content">
+          <span class="demo-banner__badge">Live</span>
+          <p class="demo-banner__text">
+            <strong>Interactive ERPNext &amp; Portal Demos</strong> — preview workflows and grab demo login credentials before launching.
+          </p>
+        </div>
+        <a href="/portfolio/demos.html" class="demo-banner__cta">
+          Go to Demos &rarr;
+        </a>
+      </div>
+
       <div class="hero__main">
         <div class="hero__content">
-          <p class="hero__greeting">Hello, My name is</p>
+          <p class="hero__greeting">Hello, my name is</p>
           <h1 id="hero-heading" class="hero__title">
             <span class="hero__title-wrapper">Moses<span class="hero__title-accent"></span></span>
           </h1>
-          <p class="hero__subtitle">Frappe Developer & ERPNext Consultant with 5 years of experience. Building custom Frappe v16 apps, Vue 3 web portals, Marley Healthcare workflows, and self-hosted Docker/Traefik deployments out of Nairobi, Kenya.</p>
+          <p class="hero__subtitle">Frappe Framework &amp; ERPNext Developer delivering end-to-end implementations from discovery and data migration to go-live. Experienced in custom Frappe apps, DocTypes, Script Reports, Jinja print formats, REST API integrations (M-Pesa Daraja, KRA eTIMS), Vue 3 portals, MariaDB tuning, and Bench/Docker/Linux operations in Nairobi, Kenya.</p>
           <div class="hero__actions">
-            <a href="https://fractalspacelabs.co.ke/contact" class="hero__cta hero__cta--primary">Erpnext Demo</a>
-            <a href="https://fractalspacelabs.co.ke/engagements" class="store hero__cta hero__cta--secondary">View curriculum vitae &nbsp;<svg class="external-icon" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 11L11 1M11 1H1M11 1v10"/></svg></a>
+            <a href="/portfolio/demos.html" class="hero__cta hero__cta--primary">ERPNext Demo</a>
+            <a href="/cv" class="store hero__cta hero__cta--secondary">View Curriculum Vitae &nbsp;<svg class="external-icon" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 11L11 1M11 1H1M11 1v10"/></svg></a>
           </div>
         </div>
 
@@ -142,42 +155,29 @@
               </linearGradient>
             </defs>
 
-            <!-- Simplified Circular Emblem + Rocket + Orbit -->
             <g transform="translate(8, 8)">
-              <!-- Outer circle -->
               <circle cx="32" cy="32" r="30" fill="none" stroke="url(#fsl-grad)" stroke-width="3.5"/>
-              <!-- Subtle gold arc accent -->
               <path d="M 8 44 A 27 27 0 0 0 56 44" fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
-              <!-- Rocket silhouette -->
               <path d="M32 10 C39 18 41 29 41 38 L37 42 L27 42 L23 38 C23 29 25 18 32 10 Z" fill="url(#fsl-grad)"/>
-              <!-- Rocket window -->
               <circle cx="32" cy="24" r="3.5" fill="var(--color-bg, #ffffff)"/>
-              <!-- Rocket fins -->
               <path d="M23 34 L17 42 L24 41 Z" fill="url(#fsl-grad)"/>
               <path d="M41 34 L47 42 L40 41 Z" fill="url(#fsl-grad)"/>
-              <!-- Planet orbit dot -->
               <circle cx="48" cy="20" r="3" fill="#d4af37"/>
             </g>
 
-            <!-- Wordmark (uses currentColor so it flips cleanly in dark mode) -->
             <text x="86" y="38" font-family="Open Sans, system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" fill="currentColor">Fractal Space</text>
             <text x="86" y="64" font-family="Open Sans, system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#d4af37">LABS</text>
           </svg>
 
-          <!-- Flair Dental Smile SVG-->
-          <svg class="company-logo company-logo--svg" viewBox="0 0 380 80" role="img" aria-label="Flair Dental Smile" xmlns="http://www.w3.org/2000/svg">
-            <!-- Clean Dental Icon (Tooth + Sparkle) -->
+          <!-- Flair Smile Dental SVG -->
+          <svg class="company-logo company-logo--svg" viewBox="0 0 380 80" role="img" aria-label="Flair Smile Dental Care" xmlns="http://www.w3.org/2000/svg">
             <g transform="translate(8, 10)">
-              <!-- Tooth silhouette -->
               <path d="M22 10 C12 10 8 18 10 28 C12 37 15 49 20 51 C23 52 24 44 27 40 C29 37 31 37 33 40 C36 44 37 52 40 51 C45 49 48 37 50 28 C52 18 48 10 38 10 C34 10 32 13 30 13 C28 13 26 10 22 10 Z"
                     fill="none" stroke="#0ea5e9" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-              <!-- Bright smile curve inside tooth -->
               <path d="M22 25 Q30 32 38 25" fill="none" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round"/>
-              <!-- Subtle sparkle (top right) -->
               <path d="M51 6 L52.5 11 L57.5 12.5 L52.5 14 L51 19 L49.5 14 L44.5 12.5 L49.5 11 Z" fill="#0ea5e9"/>
             </g>
 
-            <!-- Wordmark (uses currentColor so it flips cleanly in dark mode) -->
             <text x="82" y="38" font-family="Open Sans, system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" letter-spacing="0.5" fill="currentColor">FLAIR <tspan fill="#0ea5e9">DENTAL</tspan> SMILE</text>
             <text x="84" y="58" font-family="Open Sans, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="currentColor" opacity="0.7">CREATING BRIGHTER SMILES</text>
           </svg>
@@ -198,7 +198,7 @@
       <div class="bento-grid">
         <article class="bento-item bento-item--large">
           <div class="bento-item__year">2026 — Now</div>
-          <h3 class="bento-item__role"> Frappe developer &amp; ERPNext Consultant</h3>
+          <h3 class="bento-item__role">Frappe Developer &amp; ERPNext Consultant</h3>
           <p class="bento-item__company">Fractal Space Labs — Nairobi, Kenya</p>
           <p class="bento-item__description">Building and deploying custom Frappe v16 &amp; ERPNext systems, Vue 3/TypeScript patient portals (frappe_webportals), Marley Healthcare workflows, and multi-tenant Docker/Traefik hosting for East African clinics and SMEs.</p>
         </article>
@@ -310,10 +310,10 @@
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year"></span> Moses Kiprono Bett</p>
+    <p>&copy; <span id="year"></span> Moses Kiprono Bett</p>
   </footer>
 
-  <script src="/assets/portfolio/js/main.js"></script>
+  <script src="/assets/portfolio/js/main.js?v={{ frappe.utils.now() | urlencode }}"></script>
 </body>
 
 </html>

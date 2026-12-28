@@ -1,16 +1,14 @@
 /**
- * Portfolio: year in footer + dynamic writing section + dynamic projects section.
+ * Portfolio: year in footer + dynamic writing section + dynamic projects section + demos modal.
  */
 (function () {
   // Page loader — skip on fast loads (localhost)
   var loader = document.querySelector('.page-loader');
   if (loader) {
     if (document.readyState === 'complete') {
-      // Already loaded (cached/fast) — kill it immediately
       loader.classList.add('page-loader--done');
     } else {
       window.addEventListener('load', function () {
-        // CSS animation handles the reveal; JS is just a safety net
         setTimeout(function () { loader.classList.add('page-loader--done'); }, 1800);
       });
     }
@@ -31,17 +29,16 @@
     if (!projectsGrid) return;
 
     fetch('/assets/portfolio/data/projects.json')
-      .then(function(response) {
+      .then(function (response) {
         if (!response.ok) throw new Error('Failed to load projects');
         return response.json();
       })
-      .then(function(projects) {
-        // Filter featured projects and sort by order
+      .then(function (projects) {
         var featuredProjects = projects
-          .filter(function(project) { return project.featured; })
-          .sort(function(a, b) { return a.order - b.order; });
+          .filter(function (project) { return project.featured; })
+          .sort(function (a, b) { return a.order - b.order; });
 
-        projectsGrid.innerHTML = featuredProjects.map(function(project) {
+        projectsGrid.innerHTML = featuredProjects.map(function (project) {
           var links = '';
           if (project.links.github) {
             links += `<a href="${project.links.github}" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" class="project-link" data-tooltip="GitHub">${githubIcon}</a>`;
@@ -67,55 +64,208 @@
           `;
         }).join('');
       })
-      .catch(function(error) {
+      .catch(function (error) {
         console.error('Error loading projects:', error);
         projectsGrid.innerHTML = '<p style="color: var(--color-text-muted); text-align: center;">Unable to load projects at this time.</p>';
       });
   }
 
-// Load and render demos section
+  // ============================================================================
+  // Demos & Popover Modal Lifecycle
+  // ============================================================================
+  var loadedFeaturedDemos = [];
+  var demoModalLastTrigger = null;
+
+  function ensureDemoModal() {
+    var existing = document.getElementById('demo-popover');
+    if (existing) return existing;
+
+    var backdrop = document.createElement('div');
+    backdrop.id = 'demo-popover';
+    backdrop.className = 'demo-popover';
+    backdrop.setAttribute('aria-hidden', 'true');
+    backdrop.style.display = 'none';
+    backdrop.innerHTML = `
+      <div class="demo-popover__dialog" role="dialog" aria-modal="true" aria-labelledby="demo-popover-title">
+        <button type="button" class="demo-popover__close" aria-label="Close demo info">&times;</button>
+        <h3 id="demo-popover-title" class="demo-popover__title"></h3>
+        <p id="demo-popover-summary" class="demo-popover__summary"></p>
+
+        <div id="demo-popover-creds" class="demo-popover__creds">
+          <div class="demo-popover__cred-row">
+            <span class="demo-popover__cred-label">Username</span>
+            <code id="demo-popover-user" class="demo-popover__cred-value"></code>
+            <button type="button" class="demo-popover__copy" data-copy-target="demo-popover-user">Copy</button>
+          </div>
+          <div class="demo-popover__cred-row">
+            <span class="demo-popover__cred-label">Password</span>
+            <code id="demo-popover-pass" class="demo-popover__cred-value"></code>
+            <button type="button" class="demo-popover__copy" data-copy-target="demo-popover-pass">Copy</button>
+          </div>
+        </div>
+
+        <p class="demo-popover__note">Copy the credentials above, then open the demo login page and paste them in.</p>
+        <a id="demo-popover-cta" href="#" target="_blank" rel="noopener noreferrer" class="hero__cta hero__cta--primary demo-popover__cta">
+          Go to Demo Login →
+        </a>
+      </div>
+    `;
+
+    document.body.appendChild(backdrop);
+
+    backdrop.querySelector('.demo-popover__close').addEventListener('click', closeDemoModal);
+    backdrop.addEventListener('click', function (e) {
+      if (e.target === backdrop) closeDemoModal();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && backdrop.classList.contains('is-open')) {
+        closeDemoModal();
+      }
+    });
+
+    backdrop.querySelectorAll('.demo-popover__copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.getAttribute('data-copy-target'));
+        if (!target) return;
+        var text = target.textContent;
+
+        function showCopied() {
+          var orig = btn.textContent;
+          btn.textContent = 'Copied!';
+          btn.disabled = true;
+          setTimeout(function () {
+            btn.textContent = orig;
+            btn.disabled = false;
+          }, 1200);
+        }
+
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(showCopied);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showCopied();
+        }
+      });
+    });
+
+    return backdrop;
+  }
+
+  function openDemoModal(demo, triggerEl) {
+    var modal = ensureDemoModal();
+    demoModalLastTrigger = triggerEl || document.activeElement;
+
+    modal.querySelector('#demo-popover-title').textContent = demo.name || 'Live Demo';
+    modal.querySelector('#demo-popover-summary').textContent =
+      (demo.demo && demo.demo.summary) ? demo.demo.summary : (demo.description || '');
+
+    var credsEl = modal.querySelector('#demo-popover-creds');
+    if (demo.demo && demo.demo.username && demo.demo.password) {
+      modal.querySelector('#demo-popover-user').textContent = demo.demo.username;
+      modal.querySelector('#demo-popover-pass').textContent = demo.demo.password;
+      credsEl.style.display = 'flex';
+    } else {
+      credsEl.style.display = 'none';
+    }
+
+    var ctaEl = modal.querySelector('#demo-popover-cta');
+    if (demo.links && demo.links.live) {
+      ctaEl.href = demo.links.live;
+      ctaEl.style.display = 'inline-block';
+    } else {
+      ctaEl.style.display = 'none';
+    }
+
+    modal.classList.add('is-open');
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    var closeBtn = modal.querySelector('.demo-popover__close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeDemoModal() {
+    var modal = document.getElementById('demo-popover');
+    if (!modal) return;
+
+    modal.classList.remove('is-open');
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+
+    if (demoModalLastTrigger && typeof demoModalLastTrigger.focus === 'function') {
+      demoModalLastTrigger.focus();
+      demoModalLastTrigger = null;
+    }
+  }
+
   function loadDemos() {
     var demosGrid = document.getElementById('demos-grid');
     if (!demosGrid) return;
 
-    fetch('/assets/portfolio/data/demos.json')
-      .then(function(response) {
+    fetch('/assets/portfolio/data/demos.json?v=' + Date.now())
+      .then(function (response) {
         if (!response.ok) throw new Error('Failed to load demos');
         return response.json();
       })
-      .then(function(demos) {
-        // Filter featured demos and sort by order
-        var featuredDemos = demos
-          .filter(function(demo) { return demo.featured; })
-          .sort(function(a, b) { return a.order - b.order; });
+      .then(function (demos) {
+        loadedFeaturedDemos = demos
+          .filter(function (demo) { return demo.featured; })
+          .sort(function (a, b) { return a.order - b.order; });
 
-        demosGrid.innerHTML = featuredDemos.map(function(demo) {
+        demosGrid.innerHTML = loadedFeaturedDemos.map(function (demo, idx) {
           var links = '';
-          if (demo.links.github) {
-            links += `<a href="${demo.links.github}" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" class="project-link" data-tooltip="GitHub">${githubIcon}</a>`;
+          if (demo.links && demo.links.github) {
+            links += `<a href="${demo.links.github}" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub" class="demo-link" data-tooltip="GitHub">${githubIcon}</a>`;
           }
-          if (demo.links.live) {
-            links += `<a href="${demo.links.live}" target="_blank" rel="noopener noreferrer" aria-label="View live site" class="project-link" data-tooltip="Live Demo">${externalIcon}</a>`;
+          if (demo.links && demo.links.live) {
+            links += `<button type="button" class="demo-link demo-launch-btn" data-demo-index="${idx}" aria-label="Open demo details and login info" data-tooltip="Live Demo">${externalIcon}</button>`;
           }
+
+          var credNote = (demo.demo && demo.demo.username && demo.demo.password)
+            ? `<div class="demo-card__note">
+                 <span class="demo-card__note-text">Demo login available</span>
+                 <button type="button" class="demo-card__note-btn demo-launch-btn" data-demo-index="${idx}">
+                   View Credentials &amp; Launch →
+                 </button>
+               </div>`
+            : '';
 
           return `
-            <article class="project-card">
-              <div class="project-card__header">
-                <h3 class="project-card__name">${demo.name}</h3>
-                <div class="project-card__links">
+            <article class="demo-card">
+              <div class="demo-card__header">
+                <h3 class="demo-card__name">${demo.name}</h3>
+                <div class="demo-card__links">
                   ${links}
                 </div>
               </div>
-              <p class="project-card__description">${demo.description}</p>
-              <div class="project-card__footer">
-                ${demo.tech ? `<span class="project-card__tech">${demo.tech}</span>` : ''}
-                ${demo.language ? `<span class="project-card__language">${demo.language}</span>` : ''}
+              <p class="demo-card__description">${demo.description}</p>
+              ${credNote}
+              <div class="demo-card__footer">
+                ${demo.tech ? `<span class="demo-card__tech">${demo.tech}</span>` : ''}
+                ${demo.language ? `<span class="demo-card__language">${demo.language}</span>` : ''}
               </div>
             </article>
           `;
         }).join('');
+
+        demosGrid.onclick = function (e) {
+          var btn = e.target.closest('.demo-launch-btn');
+          if (!btn) return;
+          var idx = Number(btn.getAttribute('data-demo-index'));
+          var demo = loadedFeaturedDemos[idx];
+          if (demo) openDemoModal(demo, btn);
+        };
       })
-      .catch(function(error) {
+      .catch(function (error) {
         console.error('Error loading demos:', error);
         demosGrid.innerHTML = '<p style="color: var(--color-text-muted); text-align: center;">Unable to load demos at this time.</p>';
       });
@@ -130,20 +280,18 @@
       '/assets/portfolio/data/writings/medium_writings.json',
       '/assets/portfolio/data/writings/scaler_writings.json',
       '/assets/portfolio/data/writings/sweetcodey_writings.json'
-      // Add more sources here as you create them, e.g.:
-      // '/assets/portfolio/data/writings/scaler_writings.json'
     ];
 
-    Promise.all(sources.map(function(src) {
+    Promise.all(sources.map(function (src) {
       return fetch(src)
-        .then(function(r) { return r.ok ? r.json() : []; })
-        .catch(function() { return []; });
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .catch(function () { return []; });
     }))
-    .then(function(results) {
+    .then(function (results) {
       var all = [].concat.apply([], results);
 
       var sorted = all
-        .sort(function(a, b) { return new Date(b.date) - new Date(a.date); })
+        .sort(function (a, b) { return new Date(b.date) - new Date(a.date); })
         .slice(0, 5);
 
       if (!sorted.length) {
@@ -151,7 +299,7 @@
         return;
       }
 
-      writingList.innerHTML = sorted.map(function(writing) {
+      writingList.innerHTML = sorted.map(function (writing) {
         return `
           <article class="writing-item" itemscope itemtype="https://schema.org/BlogPosting">
             <time class="writing-item__date" datetime="${writing.date}" itemprop="datePublished">${writing.displayDate}</time>
@@ -165,7 +313,7 @@
                 </a>
               </h3>
               <p class="writing-item__excerpt" itemprop="description">${writing.excerpt}</p>
-              <meta itemprop="author" content="Ganesh Kumar Marimuthu">
+              <meta itemprop="author" content="Moses Kiprono Bett">
             </div>
           </article>
         `;
@@ -189,7 +337,6 @@
     themeToggle.addEventListener('click', function () {
       var current = document.documentElement.getAttribute('data-theme');
       applyTheme(current === 'dark' ? 'light' : 'dark');
-      // Trigger spin animation
       themeToggle.classList.add('theme-toggle--spin');
       setTimeout(function () { themeToggle.classList.remove('theme-toggle--spin'); }, 400);
     });
@@ -214,6 +361,7 @@
   // Initialize
   loadProjects();
   loadWritings();
+  loadDemos();
 
   // Active nav highlighting via IntersectionObserver
   var sections = document.querySelectorAll('section[id]');
@@ -228,7 +376,7 @@
       }
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
-  
+
   sections.forEach(function (s) { observer.observe(s); });
 
   // Mobile menu toggle
@@ -245,24 +393,22 @@
   function openMenu() {
     navToggle.setAttribute('aria-expanded', 'true');
     navList.classList.add('active');
+    if (navBackdrop) navBackdrop.classList.remove('active');
     if (navBackdrop) navBackdrop.classList.add('active');
   }
-  
+
   if (navToggle && navList) {
-    navToggle.addEventListener('click', function() {
+    navToggle.addEventListener('click', function () {
       var isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
       isExpanded ? closeMenu() : openMenu();
     });
-    
-    // Close menu when clicking on a link
-    var navLinks = navList.querySelectorAll('a');
-    navLinks.forEach(function(link) {
+
+    navList.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', closeMenu);
     });
-    
-    // Close menu when clicking backdrop or outside
+
     if (navBackdrop) navBackdrop.addEventListener('click', closeMenu);
-    document.addEventListener('click', function(event) {
+    document.addEventListener('click', function (event) {
       if (!navToggle.contains(event.target) && !navList.contains(event.target)) {
         closeMenu();
       }

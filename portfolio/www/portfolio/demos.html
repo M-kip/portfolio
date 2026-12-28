@@ -38,7 +38,7 @@
   <link rel="preload" href="/assets/portfolio/images/Avatar.webp" as="image" type="image/webp">
   <link rel="preload" href="/assets/portfolio/images/AvatarDark.webp" as="image" type="image/webp">
 
-  <link rel="stylesheet" href="/assets/portfolio/css/styles.css">
+  <link rel="stylesheet" href="/assets/portfolio/css/styles.css?v={{ frappe.utils.now() | urlencode }}">
   <script>
     (function () { var t = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t) })();
   </script>
@@ -62,7 +62,7 @@
     ],
     "sameAs": [
       "https://github.com/M-kip",
-      "https://linkedin.com/in/your-linkedin-handle"
+      "https://linkedin.com/in/moses-kiprono"
     ]
   }
   </script>
@@ -161,7 +161,7 @@
     <p>© <span id="year"></span> Moses Kiprono Bett</p>
   </footer>
 
-  <script src="/assets/portfolio/js/main.js"></script>
+  <script src="/assets/portfolio/js/main.js?v={{ frappe.utils.now() | urlencode }}"></script>
 </body>
 
 </html>

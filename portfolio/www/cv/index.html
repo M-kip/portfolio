@@ -17,15 +17,15 @@
 	<link rel="icon" href="/assets/portfolio/builder_assets/watermarked_img_1360049005373815267384579d.jpg" media="(prefers-color-scheme: light)"/>
 	<link rel="icon" href="/assets/portfolio/builder_assets/watermarked_img_1360049005373815267384579d.jpg" media="(prefers-color-scheme: dark)"/>
 	<meta name="title" content="Moses Kiprono CV">
-	<meta name="description" content="Moses Kiprono — Software Developer & ERPNext Specialist.">
+	<meta name="description" content="Moses Kiprono Bett — Frappe Framework & ERPNext Developer.">
 	<meta name="image" content="https://fractalspacelabs.co.ke/assets/portfolio/builder_assets/page-6183b644-preview.webp">
 	<meta name="language" content="en">
 	<meta property="og:type" content="article">
 	<meta property="og:title" content="Moses Kiprono CV">
-	<meta property="og:description" content="Moses Kiprono — Software Developer & ERPNext Specialist.">
+	<meta property="og:description" content="Moses Kiprono Bett — Frappe Framework & ERPNext Developer.">
 	<meta property="og:image" content="https://fractalspacelabs.co.ke/assets/portfolio/builder_assets/page-6183b644-preview.webp">
 	<meta name="twitter:title" content="Moses Kiprono CV">
-	<meta name="twitter:description" content="Moses Kiprono — Software Developer & ERPNext Specialist.">
+	<meta name="twitter:description" content="Moses Kiprono Bett — Frappe Framework & ERPNext Developer.">
 	<meta name="twitter:image" content="https://fractalspacelabs.co.ke/assets/portfolio/builder_assets/page-6183b644-preview.webp">
 	<meta name="twitter:card" content="summary_large_image">
 	<link rel="stylesheet" href="/assets/builder/reset.css?v=7" media="screen">
@@ -37,7 +37,6 @@
 		::selection { background: Highlight; color: HighlightText }
 		img { filter: var(--builder-image-dim, none) }
 		picture img { filter: none }
-		/* a link is hovered (or tapped) or keyboard-focused as it's activated, so its #id jump scrolls the page and nested blocks smoothly unless set to instant */
 		:root:has(a[href^="#"]:is(:hover, :focus-visible)), :root:has(a[href^="#"]:is(:hover, :focus-visible)) * { scroll-behavior: smooth }
 		:root:has(a[data-scroll-behavior="instant"]:is(:hover, :focus-visible)), :root:has(a[data-scroll-behavior="instant"]:is(:hover, :focus-visible)) * { scroll-behavior: auto }
 		@media (prefers-color-scheme: dark) { :root:not([data-prefers-color-scheme="light"]):not([data-theme="light"]) { --builder-image-dim: brightness(0.85) contrast(1.05) } }
@@ -51,151 +50,42 @@
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" media="screen">
 
 	<style>
-	/* =============================================================================
-	   Page Layout
-	   ============================================================================= */
 		.fb-251f27c3 { align-items: center;background-color: var(--a8c1fa45-7581-4564-858d-9ac9e6155d64, #E9E7E2);color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);display: flex;flex-direction: column;flex-shrink: 0;font-family: IBM\ Plex\ Sans;width: 100%; }
 		.fb-ea58753a { background-color: var(--2ca1d14b-4362-4532-8fea-82364c8b69e9, #FFFFFF);border-radius: 3px;box-shadow: 0 24px 60px rgba(35, 35, 35, 0.10), 0 2px 8px rgba(35, 35, 35, 0.06);display: flex;flex-direction: column;flex-shrink: 0;margin-bottom: 72px;margin-top: 40px;max-width: 840px;padding: 64px 72px;width: 100%; }
 		@media only screen and (max-width: 576px) { .fb-ea58753a { margin-bottom: 36px;margin-top: 16px;padding: 32px 22px; } }
 		.fb-7e6ac7a4 { display: flex;flex-direction: column;flex-shrink: 0;width: 100%; }
-
-	/* =============================================================================
-	   Header/Nav Section
-	   ============================================================================= */
 		.fb-09c53a41 { align-items: flex-start;display: flex;flex-direction: row;flex-shrink: 0;gap: 20px;justify-content: space-between;width: 100%; }
 		@media only screen and (max-width: 576px) { .fb-09c53a41 { flex-direction: column; } }
 		.fb-ee279356 { display: flex;flex-direction: column;flex-shrink: 0;gap: 6px;width: fit-content; }
 		.fb-88b30a82 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 38px;font-weight: 500;height: fit-content;line-height: 1.05;min-width: 10px;width: fit-content; }
 		.fb-d1d04864 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-
-	/* =============================================================================
-	   Nav Links
-	   ============================================================================= */
 		.fb-f5da5f1d { align-items: center;display: flex;flex-direction: row;flex-shrink: 0;gap: 18px;width: fit-content; }
 		@media only screen and (max-width: 576px) { .fb-f5da5f1d { gap: 12px; } }
-		.fb-6e1ac779 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-decoration: none;text-transform: uppercase;width: fit-content;transition: color 0.15s ease-out; }
-		.fb-6e1ac779:hover { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64); }
-		.fb-e6387af5 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-decoration: none;text-transform: uppercase;width: fit-content;transition: color 0.15s ease-out; }
-		.fb-e6387af5:hover { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64); }
-		.fb-9e2996b1 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-decoration: none;text-transform: uppercase;width: fit-content;transition: color 0.15s ease-out; }
-		.fb-9e2996b1:hover { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64); }
+		.fb-6e1ac779, .fb-e6387af5, .fb-9e2996b1 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-decoration: none;text-transform: uppercase;width: fit-content;transition: color 0.15s ease-out; }
+		.fb-6e1ac779:hover, .fb-e6387af5:hover, .fb-9e2996b1:hover { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64); }
 		.fb-c02bbacb { align-items: center;border-radius: 100px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);display: inline-flex;flex-direction: row;flex-shrink: 0;height: 30px;justify-content: center;width: 30px; }
 		.fb-c02bbacb:hover { background-color: var(--a8c1fa45-7581-4564-858d-9ac9e6155d64, #E9E7E2); }
-		.fb-907ed58e { align-items: center;color: currentColor;display: none;flex-shrink: 0;height: fit-content;justify-content: center;line-height: 0;min-width: 0px;width: fit-content; }
-		.fb-50eb95a1 { align-items: center;color: currentColor;display: none;flex-shrink: 0;height: fit-content;justify-content: center;line-height: 0;min-width: 0px;width: fit-content; }
-
-	/* =============================================================================
-	   Contact Info & About
-	   ============================================================================= */
+		.fb-907ed58e, .fb-50eb95a1 { align-items: center;color: currentColor;display: none;flex-shrink: 0;height: fit-content;justify-content: center;line-height: 0;min-width: 0px;width: fit-content; }
 		.fb-86e3b2e3 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 12px;min-width: 10px;text-transform: uppercase;width: fit-content; }
 		.fb-91bdcfd3 { background-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);height: 2px;margin-top: 18px;width: 100%; }
 		.fb-cd3f5319 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 15px;font-weight: 400;height: fit-content;line-height: 1.75;margin-top: 28px;min-width: 10px;width: fit-content; }
-
-	/* =============================================================================
-	   Education Section
-	   ============================================================================= */
-		.fb-a98b48f9 { border-bottom-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);border-bottom-style: solid;border-bottom-width: 2px;color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 34px;min-width: 10px;padding-bottom: 8px;text-transform: uppercase;width: 100%; }
-		.fb-313ed8ca { align-items: flex-start;border-top-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-top-style: solid;border-top-width: 0px;display: flex;flex-direction: row;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-313ed8ca { flex-direction: column;gap: 8px;padding: 18px 0; } }
-		.fb-0050cb67 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);flex-shrink: 0;font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;padding-top: 5px;text-transform: uppercase;width: 150px; }
-		@media only screen and (max-width: 576px) { .fb-0050cb67 { padding-top: 0px;width: fit-content; } }
-		.fb-b2de0eab { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-b2de0eab { flex-basis: auto;width: 100%; } }
-		.fb-ca416af6 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-4b62a71b { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-e826fe94 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-5b3399e8 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-88079f6c { align-items: flex-start;border-top-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-top-style: solid;border-top-width: 0px;display: flex;flex-direction: row;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-88079f6c { flex-direction: column;gap: 8px;padding: 18px 0; } }
-		.fb-5b0c92e1 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);flex-shrink: 0;font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;padding-top: 5px;text-transform: uppercase;width: 150px; }
-		@media only screen and (max-width: 576px) { .fb-5b0c92e1 { padding-top: 0px;width: fit-content; } }
-		.fb-e68f6dca { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-e68f6dca { flex-basis: auto;width: 100%; } }
-		.fb-819238e7 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-1adcb090 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-7497f937 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-71e17c9e { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-
-	/* =============================================================================
-	   Core Competencies Section
-	   ============================================================================= */
-		.fb-39844f32 { border-bottom-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);border-bottom-style: solid;border-bottom-width: 2px;color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 34px;min-width: 10px;padding-bottom: 8px;text-transform: uppercase;width: 100%; }
-		.fb-091e99b1 { align-items: flex-start;border-top-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-top-style: solid;border-top-width: 0px;display: flex;flex-direction: column;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-091e99b1 { flex-direction: column;gap: 8px;padding: 18px 0; } }
-		.fb-8d0720c9 { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-8d0720c9 { flex-basis: auto;width: 100%; } }
-		.fb-6f9fb954 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-72891266 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-a0ea2827 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-c841de12 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-20856a06 { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-20856a06 { flex-basis: auto;width: 100%; } }
-		.fb-c883c401 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-c347aaec { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-6b7444ec { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-618543ba { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-773cc0a2 { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-773cc0a2 { flex-basis: auto;width: 100%; } }
-		.fb-49161b2e { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-6e9ade57 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-bc43ad26 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-4ac621c4 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-b4d8fa99 { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-b4d8fa99 { flex-basis: auto;width: 100%; } }
-		.fb-fd74c3cc { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-7aa0242b { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-2a8eec0b { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-b11259dc { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-79485c3d { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-79485c3d { flex-basis: auto;width: 100%; } }
-		.fb-23e16f7c { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-836336ac { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-eb435b22 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-70ec03c2 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-
-	/* =============================================================================
-	   Professional Experience Section
-	   ============================================================================= */
-		.fb-3fbfebf8 { border-bottom-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);border-bottom-style: solid;border-bottom-width: 2px;color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 34px;min-width: 10px;padding-bottom: 8px;text-transform: uppercase;width: 100%; }
-		.fb-33371a0d { align-items: flex-start;border-top-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-top-style: solid;border-top-width: 0px;display: flex;flex-direction: row;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-33371a0d { flex-direction: column;gap: 8px;padding: 18px 0; } }
-		.fb-16d8cde9 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);flex-shrink: 0;font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;padding-top: 5px;text-transform: uppercase;width: 150px; }
-		@media only screen and (max-width: 576px) { .fb-16d8cde9 { padding-top: 0px;width: fit-content; } }
-		.fb-b0fb776e { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-b0fb776e { flex-basis: auto;width: 100%; } }
-		.fb-2bf81946 { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-ac098831 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-3a35064e { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-69ed8e54 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-ac527e47 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-a31b36cd { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
+		.fb-a98b48f9, .fb-39844f32, .fb-3fbfebf8, .fb-4e5e84eb { border-bottom-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);border-bottom-style: solid;border-bottom-width: 2px;color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 34px;min-width: 10px;padding-bottom: 8px;text-transform: uppercase;width: 100%; }
+		.fb-313ed8ca, .fb-88079f6c, .fb-33371a0d { align-items: flex-start;border-top-style: solid;border-top-width: 0px;display: flex;flex-direction: row;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
+		@media only screen and (max-width: 576px) { .fb-313ed8ca, .fb-88079f6c, .fb-33371a0d { flex-direction: column;gap: 8px;padding: 18px 0; } }
+		.fb-0050cb67, .fb-5b0c92e1, .fb-16d8cde9, .fb-49e1084a { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);flex-shrink: 0;font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;padding-top: 5px;text-transform: uppercase;width: 150px; }
+		@media only screen and (max-width: 576px) { .fb-0050cb67, .fb-5b0c92e1, .fb-16d8cde9, .fb-49e1084a { padding-top: 0px;width: fit-content; } }
+		.fb-b2de0eab, .fb-e68f6dca, .fb-8d0720c9, .fb-20856a06, .fb-773cc0a2, .fb-b4d8fa99, .fb-79485c3d, .fb-b0fb776e, .fb-355515bd { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
+		@media only screen and (max-width: 576px) { .fb-b2de0eab, .fb-e68f6dca, .fb-8d0720c9, .fb-20856a06, .fb-773cc0a2, .fb-b4d8fa99, .fb-79485c3d, .fb-b0fb776e, .fb-355515bd { flex-basis: auto;width: 100%; } }
+		.fb-ca416af6, .fb-819238e7, .fb-6f9fb954, .fb-c883c401, .fb-49161b2e, .fb-fd74c3cc, .fb-23e16f7c, .fb-2bf81946, .fb-21a2b2ba { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
+		.fb-4b62a71b, .fb-1adcb090, .fb-72891266, .fb-c347aaec, .fb-6e9ade57, .fb-7aa0242b, .fb-836336ac, .fb-ac098831, .fb-ded94782 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
+		.fb-e826fe94, .fb-7497f937, .fb-a0ea2827, .fb-6b7444ec, .fb-bc43ad26, .fb-2a8eec0b, .fb-eb435b22, .fb-3a35064e, .fb-f7546807 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
+		.fb-5b3399e8, .fb-71e17c9e, .fb-c841de12, .fb-618543ba, .fb-4ac621c4, .fb-b11259dc, .fb-70ec03c2, .fb-69ed8e54, .fb-ac527e47, .fb-a31b36cd, .fb-5a70b967, .fb-0809e9d7, .fb-18dda506, .fb-d1441666 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
+		.fb-091e99b1 { align-items: flex-start;display: flex;flex-direction: column;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
+		@media only screen and (max-width: 576px) { .fb-091e99b1 { gap: 8px;padding: 18px 0; } }
 		.fb-98a60b88 { align-items: flex-start;border-top-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-top-style: solid;border-top-width: 1px;display: flex;flex-direction: row;flex-shrink: 0;gap: 28px;padding: 22px 0;width: 100%; }
 		@media only screen and (max-width: 576px) { .fb-98a60b88 { flex-direction: column;gap: 8px;padding: 18px 0; } }
-		.fb-49e1084a { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);flex-shrink: 0;font-family: IBM\ Plex\ Sans;font-size: 10px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;padding-top: 5px;text-transform: uppercase;width: 150px; }
-		@media only screen and (max-width: 576px) { .fb-49e1084a { padding-top: 0px;width: fit-content; } }
-		.fb-355515bd { display: flex;flex-basis: 0px;flex-direction: column;flex-grow: 1;flex-shrink: 1;gap: 4px;width: 100%; }
-		@media only screen and (max-width: 576px) { .fb-355515bd { flex-basis: auto;width: 100%; } }
-		.fb-21a2b2ba { color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: EB\ Garamond;font-size: 22px;font-weight: 500;height: fit-content;line-height: 1.2;min-width: 10px;width: fit-content; }
-		.fb-ded94782 { color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);font-family: IBM\ Plex\ Sans;font-size: 10.5px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;min-width: 10px;text-transform: uppercase;width: fit-content; }
-		.fb-f7546807 { display: flex;flex-direction: column;flex-shrink: 0;gap: 5px;margin-top: 8px;width: 100%; }
-		.fb-5a70b967 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-0809e9d7 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-18dda506 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-		.fb-d1441666 { color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 13.5px;font-weight: 400;height: fit-content;line-height: 1.75;min-width: 10px;width: fit-content; }
-
-	/* =============================================================================
-	   Toolkit & Footer Section
-	   ============================================================================= */
-		.fb-4e5e84eb { border-bottom-color: var(--79f05fe5-4f09-4c5d-8a27-9aada2106f3c, #1F3A64);border-bottom-style: solid;border-bottom-width: 2px;color: var(--da255c93-b50c-42ae-891d-c2135f69d80a, #232323);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 600;height: fit-content;letter-spacing: 0.14em;line-height: 1.6;margin-top: 34px;min-width: 10px;padding-bottom: 8px;text-transform: uppercase;width: 100%; }
 		.fb-b6c4d265 { align-items: center;display: flex;flex-direction: row;flex-shrink: 0;flex-wrap: wrap;gap: 8px;padding-top: 18px;width: 100%; }
-		.fb-02133e16 { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-65229d5b { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-3c03b31d { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-7e1db8f6 { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-29e10e40 { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-8348602a { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-bec9858a { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
-		.fb-c928f633 { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
+		.fb-02133e16, .fb-65229d5b, .fb-3c03b31d, .fb-7e1db8f6, .fb-29e10e40, .fb-8348602a, .fb-bec9858a, .fb-c928f633 { border-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);border-radius: 999px;border-style: solid;border-width: 1px;color: var(--8a7ddf85-187f-4dee-87c8-2de875323b1d, #8A8781);font-family: IBM\ Plex\ Sans;font-size: 11px;font-weight: 500;height: fit-content;line-height: 1;min-width: 10px;padding: 8px 14px;width: fit-content; }
 		.fb-7525fe34 { display: flex;flex-direction: column;flex-shrink: 0;width: 100%; }
 		.fb-3ee89e08 { background-color: var(--f97bb8eb-cd1c-4a57-8d26-85ba4b246640, #E4E2DD);height: 1px;margin-top: 40px;width: 100%; }
 		.fb-76c29ec8 { align-items: flex-end;display: flex;flex-direction: row;flex-shrink: 0;gap: 20px;justify-content: space-between;padding-top: 22px;width: 100%; }
@@ -213,13 +103,9 @@
 	<style id="cv-responsive-guard">
 		html, body { max-width: 100%; overflow-x: hidden; }
 		.fb-251f27c3, .fb-ea58753a, .fb-7e6ac7a4, .fb-09c53a41, .fb-7525fe34 { max-width: 100%; box-sizing: border-box; }
-		/* Document-like page on desktop: fixed width, centered, never full-screen */
 		.fb-ea58753a { width: 840px; max-width: 100%; margin-left: auto; margin-right: auto; }
-		/* Keep long/unbroken strings inside the card at every width */
 		.fb-251f27c3 [class*="fb-"] { max-width: 100%; overflow-wrap: anywhere; }
-		/* Let the header (name + nav links) wrap instead of overflowing */
 		.fb-09c53a41, .fb-f5da5f1d { flex-wrap: wrap; }
-		/* Large phones / small tablets: tighten the card before the mobile breakpoint */
 		@media only screen and (max-width: 768px) {
 			.fb-ea58753a { width: 100% !important; max-width: 100% !important; margin: 16px 0 36px !important; padding: 40px 28px !important; }
 			.fb-88b30a82 { font-size: 30px; }
@@ -233,21 +119,20 @@
 	</style>
 </head>
 
-<body class="fb-251f27c3"><script></script>
+<body class="fb-251f27c3">
 	<div class="fb-ea58753a">
 		<!-- Header & Name -->
 		<div class="fb-7e6ac7a4">
 			<div class="fb-09c53a41">
 				<div class="fb-ee279356">
 					<div class="fb-88b30a82 __text_block__">Moses Kiprono Bett</div>
-					<div class="fb-d1d04864 __text_block__">Frappe Developer &amp; Erpnext Consultant</div>
+					<div class="fb-d1d04864 __text_block__">Frappe Framework &amp; ERPNext Developer</div>
 				</div>
 				<!-- Nav Links -->
 				<div class="fb-f5da5f1d">
 					<a class="fb-6e1ac779 __text_block__" href="/cv">Download (CV)</a>
 					<a class="fb-6e1ac779 __text_block__" href="/portfolio">Portfolio</a>
 					<a class="fb-9e2996b1 __text_block__" href="/contact">Contact</a>
-					<!-- Theme Toggle -->
 					<div class="fb-c02bbacb" data-theme-toggle="">
 						<span class="fb-907ed58e __text_block__ ti-sun"><svg class="lucide lucide-sun" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg></span>
 						<span class="fb-50eb95a1 __text_block__ ti-moon"><svg class="lucide lucide-moon" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></span>
@@ -255,72 +140,72 @@
 				</div>
 			</div>
 			<!-- Contact Info -->
-			<div class="fb-86e3b2e3 __text_block__">moseskiprono@fractalspacelabs.co.ke +254140140574</div>
+			<div class="fb-86e3b2e3 __text_block__">moseskiprono@fractalspacelabs.co.ke · +254 140 140 574</div>
 			<div class="fb-91bdcfd3"></div>
 		</div>
 
-		<!-- About Me -->
-		<div class="fb-cd3f5319 __text_block__">Full-stack software engineer with 5 years of experience building enterprise applications, REST APIs, and self-hosted SaaS platforms—now specializing in the Frappe Framework  and ERPNext  ecosystem. Proven track record shipping production healthcare systems, custom Vue 3 portals, and multi-tenant Docker/Traefik infrastructure from first principles. Strong background in legacy database integration, Python backend architecture, and AI/RAG pipelines</div>
+		<!-- Summary -->
+		<div class="fb-cd3f5319 __text_block__">Software engineer with 5 years of experience building enterprise applications, REST APIs, and self-hosted platforms—specializing in Frappe Framework and ERPNext end-to-end delivery from discovery and configuration to data migration, UAT, and go-live support. Experienced extending ERPNext via custom apps, DocTypes, hooks, Script/Query Reports, and Jinja print formats without modifying core code, with practical familiarity across Accounts, Stock, Selling, Buying, CRM, and Frappe HR, Kenyan statutory workflows (VAT, KRA eTIMS, PAYE, NSSF, SHIF, Housing Levy), M-Pesa Daraja integrations, MariaDB tuning, and Bench/Docker/Linux operations.</div>
 
 		<!-- Education Section -->
 		<div class="fb-a98b48f9 __text_block__">Education</div>
 		<div class="fb-313ed8ca">
-			<div class="fb-0050cb67 __text_block__">2015 - 2021</div>
+			<div class="fb-0050cb67 __text_block__">2015 – 2021</div>
 			<div class="fb-b2de0eab">
-				<div class="fb-ca416af6 __text_block__">Bachelor in Computer Science</div>
-				<div class="fb-4b62a71b __text_block__">Moi University Eldoret </div>
+				<div class="fb-ca416af6 __text_block__">Bachelor of Science in Computer Science</div>
+				<div class="fb-4b62a71b __text_block__">Moi University, Eldoret</div>
 				<div class="fb-e826fe94">
-					<div class="fb-5b3399e8 __text_block__">– Software engineering, databases, algorithms, and computer systems</div>
+					<div class="fb-5b3399e8 __text_block__">– Software engineering, databases, algorithms, and computer systems.</div>
 				</div>
 			</div>
 		</div>
 		<div class="fb-88079f6c">
-			<div class="fb-5b0c92e1 __text_block__">2025 - 2026</div>
+			<div class="fb-5b0c92e1 __text_block__">2025 – 2026</div>
 			<div class="fb-e68f6dca">
 				<div class="fb-819238e7 __text_block__">Mandarin &amp; Chinese Cultural Studies</div>
-				<div class="fb-1adcb090 __text_block__">University of Dar Es Salaam</div>
+				<div class="fb-1adcb090 __text_block__">University of Dar es Salaam</div>
 				<div class="fb-7497f937">
-					<div class="fb-71e17c9e __text_block__">– Chinese Language &amp; Cultural Studies, University of Dar es Salaam (Confucius Institute), Tanzania</div>
+					<div class="fb-71e17c9e __text_block__">– Chinese Language &amp; Cultural Studies, Confucius Institute, Tanzania.</div>
 				</div>
 			</div>
 		</div>
 
 		<!-- Core Competencies -->
-		<div class="fb-39844f32 __text_block__">CORE COMPETENCIES</div>
+		<div class="fb-39844f32 __text_block__">Core Competencies</div>
 		<div class="fb-091e99b1">
 			<div class="fb-8d0720c9">
-				<div class="fb-6f9fb954 __text_block__">Frappe &amp; ERPNext Devloper</div>
-				<div class="fb-72891266 __text_block__">Setup, configuration and custome app development</div>
+				<div class="fb-6f9fb954 __text_block__">Frappe &amp; ERPNext Development</div>
+				<div class="fb-72891266 __text_block__">Custom apps, modules, workflows &amp; reporting</div>
 				<div class="fb-a0ea2827">
-					<div class="fb-c841de12 __text_block__">– Frappe Framework (v16), ERPNext (Accounting, Stock, Selling, Buying), Marley Healthcare (Kiosk &amp; Ticketing), Frappe Builder, and Custom App Development.</div>
+					<div class="fb-c841de12 __text_block__">– Frappe v16, ERPNext (Accounts, Stock, Selling, Buying, CRM, POS), Frappe HR, Marley Healthcare, DocTypes, hooks, server/client scripts, Query &amp; Script Reports, dashboards, and Jinja print formats without core edits.</div>
 				</div>
 			</div>
 			<div class="fb-20856a06">
 				<div class="fb-c883c401 __text_block__">Local Integrations &amp; Compliance</div>
-				<div class="fb-c347aaec __text_block__">KRA eTIMS / DigiTax</div>
+				<div class="fb-c347aaec __text_block__">M-Pesa Daraja, eTIMS &amp; statutory payroll</div>
 				<div class="fb-6b7444ec">
-					<div class="fb-618543ba __text_block__">– Local Integrations &amp; Compliance: Safaricom M-Pesa (Daraja API), KRA eTIMS / DigiTax, and Kenyan healthcare (SHA) workflows.</div>
+					<div class="fb-618543ba __text_block__">– REST APIs and integrations for Safaricom M-Pesa (Daraja), banking/payment flows, KRA eTIMS / DigiTax, Kenya VAT, PAYE, NSSF, SHIF, Housing Levy, and healthcare (SHA) workflows.</div>
 				</div>
 			</div>
 			<div class="fb-773cc0a2">
 				<div class="fb-49161b2e __text_block__">Frontend &amp; API Engineering</div>
-				<div class="fb-6e9ade57 __text_block__">Vue 3, TypeScript, Tailwind CSS</div>
+				<div class="fb-6e9ade57 __text_block__">Python, Vue 3, TypeScript &amp; frappe-ui</div>
 				<div class="fb-bc43ad26">
-					<div class="fb-4ac621c4 __text_block__">– Frontend &amp; API Engineering: Python (Django REST), Vue 3, TypeScript, Tailwind CSS, frappe-ui (useCall, data loaders), Pinia stores, and RESTful API Design</div>
+					<div class="fb-4ac621c4 __text_block__">– Object-oriented Python, JavaScript, Django REST, Vue 3, TypeScript, Tailwind CSS, frappe-ui, Pinia, background jobs, scheduled tasks, and caching.</div>
 				</div>
 			</div>
 			<div class="fb-b4d8fa99">
-				<div class="fb-fd74c3cc __text_block__">Databases &amp; Legacy Systems</div>
-				<div class="fb-7aa0242b __text_block__">MariaDB, Redis, PostgreSQL</div>
+				<div class="fb-fd74c3cc __text_block__">Databases, Migrations &amp; GL Impact</div>
+				<div class="fb-7aa0242b __text_block__">MariaDB, Redis, PostgreSQL &amp; Oracle</div>
 				<div class="fb-2a8eec0b">
-					<div class="fb-b11259dc __text_block__">– Databases &amp; Legacy Systems MariaDB, Redis, PostgreSQL, Oracle Autonomous Database, Oracle APEX, SQL, and PL/SQL.</div>
+					<div class="fb-b11259dc __text_block__">– Data migration, opening-balance reconciliation, GL and stock ledger verification, SQL/query tuning, MariaDB, Redis, PostgreSQL, and Oracle Autonomous Database / PL/SQL.</div>
 				</div>
 			</div>
 			<div class="fb-79485c3d">
-				<div class="fb-23e16f7c __text_block__">Cloud, DevOps &amp; AI:</div>
-				<div class="fb-836336ac __text_block__">Containerization, orchestration, hosting</div>
+				<div class="fb-23e16f7c __text_block__">Cloud, DevOps &amp; AI</div>
+				<div class="fb-836336ac __text_block__">Bench, Linux, Docker, Traefik &amp; Git</div>
 				<div class="fb-eb435b22">
-					<div class="fb-70ec03c2 __text_block__">– Cloud, DevOps &amp; AI Containerization, orchestration, hosting, and maintenance (Docker, Traefik, AlmaLinux VPS), AWS (S3, Lambda), and Gemini RAG Pipelines (Oracle Autonomous Database on Vertex AI).</div>
+					<div class="fb-70ec03c2 __text_block__">– Bench CLI deployments on Ubuntu/AlmaLinux, Docker, Traefik, Nginx, Redis, Supervisor, backups/upgrades, Git/GitHub workflows, AWS (S3, Lambda), GCP, and Gemini RAG pipelines.</div>
 				</div>
 			</div>
 		</div>
@@ -328,27 +213,27 @@
 		<!-- Professional Experience -->
 		<div class="fb-3fbfebf8 __text_block__">Professional Experience</div>
 		<div class="fb-33371a0d">
-			<div class="fb-16d8cde9 __text_block__">2026 – now</div>
+			<div class="fb-16d8cde9 __text_block__">2026 – Present</div>
 			<div class="fb-b0fb776e">
 				<div class="fb-2bf81946 __text_block__">Independent Frappe / ERPNext Developer &amp; Consultant</div>
-				<div class="fb-ac098831 __text_block__">Portfolio of 1 company</div>
+				<div class="fb-ac098831 __text_block__">Fractal Space Labs · Nairobi &amp; Remote</div>
 				<div class="fb-3a35064e">
-					<div class="fb-69ed8e54 __text_block__">– Shipped production Frappe/ERPNext v16 for Flair Smile Dental Care: custom web portal, Marley Healthcare workflows, and Traefik/Docker hosting.</div>
-					<div class="fb-ac527e47 __text_block__">– Built frappe_webportals (Vue 3, TypeScript, frappe-ui), replacing manual front-desk intake with customer self-registration and real-time slot booking integrated with Marley Healthcare.</div>
-					<div class="fb-a31b36cd __text_block__">–  Architected multi-tenant VPS infrastructure for Fractal Space Labs alongside a 5-year track record shipping Django APIs, Oracle legacy integrations, and Gemini RAG pipelines</div>
+					<div class="fb-69ed8e54 __text_block__">– Delivered Frappe/ERPNext v16 implementations and custom apps for client and internal operations (including Flair Smile Dental Care), covering configuration, workflows, and go-live support.</div>
+					<div class="fb-ac527e47 __text_block__">– Built frappe_webportals (Vue 3, TypeScript, frappe-ui) integrated with Marley Healthcare to automate intake, scheduling, and billing touchpoints without modifying core ERP code.</div>
+					<div class="fb-a31b36cd __text_block__">– Managed multi-tenant Bench/Docker/Traefik deployments, backups, SSL/Nginx routing, and API/integration patterns alongside Django services and RAG pipelines.</div>
 				</div>
 			</div>
 		</div>
 		<div class="fb-98a60b88">
-			<div class="fb-49e1084a __text_block__">2023 – 2025</div>
+			<div class="fb-49e1084a __text_block__">Jan 2023 – Jan 2025</div>
 			<div class="fb-355515bd">
-				<div class="fb-21a2b2ba __text_block__">Lead Software Developer · Hakika Soko Company Limited (Tanzania) · Jan 2023 – Jan 2025</div>
-				<div class="fb-ded94782 __text_block__">Dar Es salaam Tazania</div>
+				<div class="fb-21a2b2ba __text_block__">Lead Software Developer · Hakika Soko Company Limited</div>
+				<div class="fb-ded94782 __text_block__">Dar es Salaam, Tanzania</div>
 				<div class="fb-f7546807">
 					<div class="fb-5a70b967 __text_block__">– Integrated Oracle legacy databases (SQL/PL/SQL) with Oracle APEX and Django REST APIs, replacing fragmented manual data workflows with a unified web portal.</div>
-					<div class="fb-0809e9d7 __text_block__">Engineered a Retrieval-Augmented Generation (RAG) pipeline connecting Oracle Autonomous Databases to Gemini LLM on Google Cloud Vertex AI, alongside cloud infrastructure on AWS (S3, Lambda) and GCP.</div>
-					<div class="fb-18dda506 __text_block__">Led technical workshops and staff capacity-building sessions, authoring comprehensive SOPs and technical blueprints to ensure long-term maintainability.</div>
-					<div class="fb-d1441666 __text_block__">Cut ongoing system maintenance overhead by standardizing backend architecture, automating workflows, and enforcing high-availability deployment practices.</div>
+					<div class="fb-0809e9d7 __text_block__">– Engineered a Retrieval-Augmented Generation (RAG) pipeline connecting Oracle Autonomous Databases to Gemini on Google Cloud Vertex AI, alongside AWS (S3, Lambda) and GCP infrastructure.</div>
+					<div class="fb-18dda506 __text_block__">– Led technical workshops, UAT/staff training, SOPs, and technical blueprints to support long-term maintainability.</div>
+					<div class="fb-d1441666 __text_block__">– Reduced ongoing maintenance overhead by standardizing backend architecture, automating workflows, and enforcing high-availability deployment practices.</div>
 				</div>
 			</div>
 		</div>
@@ -357,13 +242,13 @@
 		<div class="fb-4e5e84eb __text_block__">Toolkit</div>
 		<div class="fb-b6c4d265">
 			<div class="fb-02133e16 __text_block__">Frappe &amp; ERPNext</div>
-			<div class="fb-65229d5b __text_block__">Python</div>
-			<div class="fb-3c03b31d __text_block__">Marley Healthcare</div>
+			<div class="fb-65229d5b __text_block__">Python &amp; JS</div>
+			<div class="fb-3c03b31d __text_block__">Marley Healthcare &amp; HR</div>
 			<div class="fb-7e1db8f6 __text_block__">Vue 3, TypeScript &amp; frappe-ui</div>
-			<div class="fb-29e10e40 __text_block__">M-Pesa &amp; KRA eTIMS Integrations</div>
-			<div class="fb-8348602a __text_block__">ERP migrations</div>
-			<div class="fb-bec9858a __text_block__">RAG Pipelines &amp; Legacy Databases</div>
-			<div class="fb-c928f633 __text_block__">DevOps</div>
+			<div class="fb-29e10e40 __text_block__">M-Pesa Daraja &amp; KRA eTIMS</div>
+			<div class="fb-8348602a __text_block__">Migrations &amp; GL Reconciliation</div>
+			<div class="fb-bec9858a __text_block__">MariaDB, Redis &amp; SQL</div>
+			<div class="fb-c928f633 __text_block__">Bench, Docker &amp; Traefik</div>
 		</div>
 
 		<!-- Footer -->
@@ -371,18 +256,13 @@
 			<div class="fb-3ee89e08"></div>
 			<div class="fb-76c29ec8">
 				<div class="fb-5c795ad3 __text_block__">Moses Kiprono Bett</div>
-				<div class="fb-c45c7b08 __text_block__">moses kirprono bett</div>
+				<div class="fb-c45c7b08 __text_block__">moses kiprono bett</div>
 			</div>
 		</div>
 	</div>
 
-	<!-- Builder Editorscript -->
 	<script>window.page_data = {}</script>
 	<script>if (!window.frappe) window.frappe = {};</script>
 	<script>frappe.csrf_token = "None";</script>
-
-	<script>
-	{const c=document.cookie,show=window.matchMedia("(min-width:768px)").matches&&c.includes("user_id=")&&!c.includes("user_id=Guest")&&!c.includes("system_user=no;");if(show){const link=document.createElement("a");link.rel="nofollow";link.href="/builder/page/page-6183b644";link.target="editor-page-6183b644";link.style.cssText="position:fixed;bottom:40px;right:50px;height:35px;width:35px;opacity:.1";link.innerHTML='<img src="/assets/builder/frontend/builder_logo.png" alt="Edit in Builder" style="box-shadow:#bdbdbd 0 0 5px;border-radius:10px"/>';link.addEventListener("mouseover",()=>link.style.opacity="1");link.addEventListener("mouseout",()=>link.style.opacity=".1");document.body.appendChild(link)}}
-	</script>
 </body>
 </html>

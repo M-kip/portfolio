@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Clinic Patient Self-Service Portal",
+    "description": "Vue 3 & TypeScript portal on Frappe/ERPNext v16 with marley_healthcare (patient intake, practitioner slots, encounters, billing), CRM lead-to-patient follow-ups, role-based workflows, and M-Pesa/Stripe payment touchpoints without core edits.",
+    "tech": "Frappe v16, ERPNext, marley_healthcare, CRM, M-Pesa, Stripe, Vue 3, TypeScript, frappe-ui, Pinia, Tailwind CSS",
+    "language": "Vue",
+    "links": {
+      "github": "https://github.com/M-kip/frappe_webportals",
+      "live": "https://erp.fractalspacelabs.co.ke"
+    },
+    "demo": {
+      "summary": "Register or sign in with the sandbox account to test marley_healthcare booking slots, CRM intake flows, and portal billing state.",
+      "username": "demo@example.com",
+      "password": "demo-password-123"
+    },
+    "featured": true,
+    "order": 1
+  },
+  {
+    "name": "Multi-Tenant SaaS Platform for ERPNext",
+    "description": "Frappe multi-tenant foundation for isolated tenant provisioning, permissions, and Bench/Docker/Traefik ops across ERPNext modules: marley_healthcare, CRM, Accounts, Stock, and Frappe HR (PAYE, NSSF, SHIF, Housing Levy).",
+    "tech": "Frappe Framework, Python, Bench, marley_healthcare, Frappe HR, CRM, Multi-Tenancy, MariaDB, Redis, Docker, Traefik",
+    "language": "Python",
+    "links": {
+      "github": "https://github.com/M-kip/saas_platform",
+      "live": "https://erp.fractalspacelabs.co.ke"
+    },
+    "demo": {
+      "summary": "Inspect tenant provisioning, isolated site routing, and module enablement across healthcare, CRM, and HR/payroll workspaces.",
+      "username": "demo@example.com",
+      "password": "demo-password-123"
+    },
+    "featured": true,
+    "order": 2
+  },
+  {
+    "name": "GL Reconciliation & M-Pesa Integrations",
+    "description": "ERPNext integration & reporting pack: M-Pesa (Daraja STK/C2B) & Stripe reconciliation, KRA eTIMS & Kenya VAT invoicing, HR statutory policy checks (PAYE/NSSF/SHIF/Housing Levy), Script/Query Reports, Jinja print formats, and GL opening-balance checks (plus Midnight ZK escrow prototype).",
+    "tech": "Frappe REST API, Python, M-Pesa Daraja, Stripe, KRA eTIMS, VAT, GL Reconciliation, Jinja Reports",
+    "language": "Integrations",
+    "links": {
+      "github": "https://github.com/M-kip/Midnight-Pangolin",
+      "live": ""
+    },
+    "featured": true,
+    "order": 3
+  }
+]
